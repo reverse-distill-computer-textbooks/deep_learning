@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Reading Plan",
+    "file": "chapters/reading-plan.md",
+    "part": "Start here"
+  },
+  {
+    "title": "01 · Introduction",
+    "file": "chapters/01.md",
+    "part": "Start here"
+  },
+  {
+    "title": "Part I · Mathematical and Learning Foundations",
+    "file": "chapters/part-i.md",
+    "part": "Part I · Foundations"
+  },
+  {
+    "title": "02 · Linear Algebra",
+    "file": "chapters/02.md",
+    "part": "Part I · Foundations"
+  },
+  {
+    "title": "03 · Probability and Information Theory",
+    "file": "chapters/03.md",
+    "part": "Part I · Foundations"
+  },
+  {
+    "title": "04 · Numerical Computation",
+    "file": "chapters/04.md",
+    "part": "Part I · Foundations"
+  },
+  {
+    "title": "05 · Machine Learning Basics",
+    "file": "chapters/05.md",
+    "part": "Part I · Foundations"
+  },
+  {
+    "title": "Part II · Training and Using Deep Networks",
+    "file": "chapters/part-ii.md",
+    "part": "Part II · Practical Networks"
+  },
+  {
+    "title": "06 · Deep Feedforward Networks",
+    "file": "chapters/06.md",
+    "part": "Part II · Practical Networks"
+  },
+  {
+    "title": "07 · Regularization for Deep Learning",
+    "file": "chapters/07.md",
+    "part": "Part II · Practical Networks"
+  },
+  {
+    "title": "08 · Optimization for Training Deep Models",
+    "file": "chapters/08.md",
+    "part": "Part II · Practical Networks"
+  },
+  {
+    "title": "09 · Convolutional Networks",
+    "file": "chapters/09.md",
+    "part": "Part II · Practical Networks"
+  },
+  {
+    "title": "10 · Sequence Modeling: Recurrent and Recursive Nets",
+    "file": "chapters/10.md",
+    "part": "Part II · Practical Networks"
+  },
+  {
+    "title": "11 · Practical Methodology",
+    "file": "chapters/11.md",
+    "part": "Part II · Practical Networks"
+  },
+  {
+    "title": "12 · Applications",
+    "file": "chapters/12.md",
+    "part": "Part II · Practical Networks"
+  },
+  {
+    "title": "Part III · Latent Variables and Generative Modeling",
+    "file": "chapters/part-iii.md",
+    "part": "Part III · Research"
+  },
+  {
+    "title": "13 · Linear Factor Models",
+    "file": "chapters/13.md",
+    "part": "Part III · Research"
+  },
+  {
+    "title": "14 · Autoencoders",
+    "file": "chapters/14.md",
+    "part": "Part III · Research"
+  },
+  {
+    "title": "15 · Representation Learning",
+    "file": "chapters/15.md",
+    "part": "Part III · Research"
+  },
+  {
+    "title": "16 · Structured Probabilistic Models for Deep Learning",
+    "file": "chapters/16.md",
+    "part": "Part III · Research"
+  },
+  {
+    "title": "17 · Monte Carlo Methods",
+    "file": "chapters/17.md",
+    "part": "Part III · Research"
+  },
+  {
+    "title": "18 · Confronting the Partition Function",
+    "file": "chapters/18.md",
+    "part": "Part III · Research"
+  },
+  {
+    "title": "19 · Approximate Inference",
+    "file": "chapters/19.md",
+    "part": "Part III · Research"
+  },
+  {
+    "title": "20 · Deep Generative Models",
+    "file": "chapters/20.md",
+    "part": "Part III · Research"
+  }
+]

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="704" height="220" viewBox="0 0 704 220" role="img" aria-labelledby="t d">
+<title id="t">Forward values and backward gradients</title>
+<desc id="d">Two inputs feed two sigmoid units, three logits, and scalar cross-entropy. The gradient follows the reverse direction through cached activations.</desc>
+<rect width="704" height="220" fill="#eef6f8" rx="14"/>
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0l8 4-8 4z" fill="#176875"/></marker><marker id="b" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0l8 4-8 4z" fill="#885435"/></marker></defs>
+<g fill="#fff" stroke="#678c9b" stroke-width="2"><rect x="25" y="64" width="117" height="58" rx="8"/><rect x="192" y="64" width="133" height="58" rx="8"/><rect x="375" y="64" width="123" height="58" rx="8"/><rect x="547" y="64" width="132" height="58" rx="8"/></g>
+<g stroke="#176875" stroke-width="3" marker-end="url(#a)"><path d="M142 94h43"/><path d="M325 94h43"/><path d="M498 94h42"/></g>
+<path d="M615 139v23H88v-23" stroke="#885435" stroke-width="2.5" stroke-dasharray="6 5" fill="none" marker-end="url(#b)"/>
+<g font-family="system-ui,sans-serif" font-size="16" text-anchor="middle" fill="#1d3f50">
+<text x="352" y="38" font-weight="bold">Forward: values and the loss</text>
+<text x="83" y="100">2 inputs</text><text x="259" y="100">2 sigmoid units</text><text x="436" y="100">3 logits</text><text x="613" y="100">scalar loss</text>
+<text x="352" y="193" fill="#71452a">Backward: local derivatives composed in reverse</text>
+</g></svg>
