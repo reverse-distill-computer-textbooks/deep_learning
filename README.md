@@ -1,6 +1,6 @@
 # Deep Learning: study companion
 
-Original notes for Ian Goodfellow, Yoshua Bengio, and Aaron Courville, *Deep Learning* (MIT Press, 2016; ISBN 9780262035613). The companion follows the book’s chapter and section numbers with editorial labels. It focuses on why a method is useful, when to use it, and how to check that it is working. Use the book for complete derivations, proofs, and examples; these notes do not reproduce its figures, problems, or text.
+Original notes for Ian Goodfellow, Yoshua Bengio, and Aaron Courville, *Deep Learning* (MIT Press, 2016; ISBN 9780262035613). The companion follows the book’s chapter and section numbers with editorial labels. It focuses on why a method is useful, when to use it, and how to check that it is working. Each chapter is written to be studied on its own, with derivations, worked examples and solved practice problems; the book remains the reference for its figures, exercises and wider treatment, and these notes do not reproduce its figures, problems, or text.
 
 ## Read and run
 
